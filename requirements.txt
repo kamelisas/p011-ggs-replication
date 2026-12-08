@@ -1,0 +1,4 @@
+# Colab (T4 GPU) already provides torch, torchvision, numpy, pandas, matplotlib, pillow.
+# Extra packages installed by the notebook:
+timm
+prettytable
